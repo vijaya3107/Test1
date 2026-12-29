@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h3>Attendance Records</h3>
+
+<table class="table table-light">
+
+<tr>
+
+<th>Student</th>
+<th>Date</th>
+<th>Status</th>
+
+</tr>
+
+{% for r in records %}
+
+<tr>
+
+<td>{{r[0]}}</td>
+<td>{{r[1]}}</td>
+<td>{{r[2]}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Welcome to Student Attendance Dashboard</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card p-3">
+
+<h4>Add Student</h4>
+
+<a href="/add_student" class="btn btn-primary">Open</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-3">
+
+<h4>Mark Attendance</h4>
+
+<a href="/mark_attendance" class="btn btn-success">Open</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-3">
+
+<h4>View Records</h4>
+
+<a href="/attendance_records" class="btn btn-warning">Open</a>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

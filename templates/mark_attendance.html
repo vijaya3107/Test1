@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h3>Mark Attendance</h3>
+
+<form method="POST">
+
+<select name="student_id" class="form-control mb-3">
+
+{% for s in students %}
+
+<option value="{{s[0]}}">{{s[1]}}</option>
+
+{% endfor %}
+
+</select>
+
+<select name="status" class="form-control mb-3">
+
+<option>Present</option>
+<option>Absent</option>
+
+</select>
+
+<button class="btn btn-success">Submit</button>
+
+</form>
+
+{% endblock %}
